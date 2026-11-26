@@ -1,0 +1,6 @@
+{
+  "name": "Forest Run",
+  "description": "An offline 2D endless runner game through enchanted woodland biomes with local high scores, unlockable runners, and responsive touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
